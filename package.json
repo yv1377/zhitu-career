@@ -1,0 +1,26 @@
+{
+  "name": "dsh-plugin-zhitu",
+  "type": "module",
+  "version": "1.2.0",
+  "description": "本地查岗位、比较技能，用桌面端当前模型进行简历诊断、模拟面试和求职规划。",
+  "keywords": [
+    "dsh-plugin",
+    "career",
+    "mcp",
+    "interview"
+  ],
+  "engines": {
+    "node": ">=20.19"
+  },
+  "private": true,
+  "main": "./dsh.mjs",
+  "bin": {
+    "zhitu-career": "./server.mjs"
+  },
+  "files": [
+    "dsh.mjs",
+    "server.mjs",
+    "jobs.json",
+    "NOTICES.txt"
+  ]
+}
