@@ -1,7 +1,7 @@
 {
   "name": "dsh-plugin-zhitu",
   "type": "module",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "description": "本地查岗位、比较技能，用桌面端当前模型进行简历诊断、模拟面试和求职规划。",
   "keywords": [
     "dsh-plugin",

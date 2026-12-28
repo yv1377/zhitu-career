@@ -1,12 +1,14 @@
 # 职途引航 · 本地求职插件
 
-**[下载完整插件 v1.5.0](https://github.com/yv1377/zhitu-career/raw/refs/heads/main/zhitu-desktop.zip)**　[WorkBuddy 插件](https://github.com/yv1377/zhitu-career/raw/refs/heads/main/zhitu-workbuddy.zip)　[DSH 原生插件](https://github.com/yv1377/zhitu-career/raw/refs/heads/main/dsh-plugin-zhitu.tgz)　[Claude 扩展](https://github.com/yv1377/zhitu-career/raw/refs/heads/main/zhitu.mcpb)
+**[下载完整插件 v1.6.0](https://github.com/yv1377/zhitu-career/raw/refs/heads/main/zhitu-desktop.zip)**　[WorkBuddy 插件](https://github.com/yv1377/zhitu-career/raw/refs/heads/main/zhitu-workbuddy.zip)　[DSH 原生插件](https://github.com/yv1377/zhitu-career/raw/refs/heads/main/dsh-plugin-zhitu.tgz)　[Claude 扩展](https://github.com/yv1377/zhitu-career/raw/refs/heads/main/zhitu.mcpb)
 
 插件在本机检索 780 份离线岗位样本，支持查看详情、比较岗位和提取辅导材料。简历分析、模拟面试和规划解读由客户端当前模型结合工具结果完成。岗位和薪资是样本，无法确认仍在招聘。
 
 > 用职途引航查广州的 Java 岗位。我会 Java、Spring 和 MySQL，帮我比较前三个岗位，再围绕第一个岗位做模拟面试，每次问一题。
 
 ## 我的规划
+
+选择探索方向、准备实习、求职投递或转岗准备，查看门槛提醒、技能排序依据和分周验收要求。每次实践最多 60 分钟，记录本周投入后仅安排剩余时间。未打卡的周次会保留，支持导入 ZT1 和 ZT2 规划码。
 
 双击 plan.html，选定目标岗位，按实际经历勾选有证据的技能，设置每周可用时间和 4、8 或 12 周周期。打卡后复制最新规划码，在另一台设备的「我的规划」导入，或让客户端调用 career_plan 接续。也可请模型先查岗位，再按你的阶段和时间制定计划。
 
