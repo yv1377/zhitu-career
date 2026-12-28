@@ -1,43 +1,38 @@
-# 职途引航 · AI 求职助手
+# 职途引航 · 本地求职插件
 
-**[下载完整版 v1.2.0](https://github.com/yv1377/zhitu-career/raw/refs/heads/main/zhitu-desktop.zip)**　[WorkBuddy 技能包](https://github.com/yv1377/zhitu-career/raw/refs/heads/main/zhitu-skill.zip)　[DSH 插件](https://github.com/yv1377/zhitu-career/raw/refs/heads/main/dsh-plugin-zhitu.tgz)　[Claude 扩展](https://github.com/yv1377/zhitu-career/raw/refs/heads/main/zhitu.mcpb)
+**[下载完整插件 v1.3.0](https://github.com/yv1377/zhitu-career/raw/refs/heads/main/zhitu-desktop.zip)**　[WorkBuddy 插件](https://github.com/yv1377/zhitu-career/raw/refs/heads/main/zhitu-workbuddy.zip)　[DSH 原生插件](https://github.com/yv1377/zhitu-career/raw/refs/heads/main/dsh-plugin-zhitu.tgz)　[Claude 扩展](https://github.com/yv1377/zhitu-career/raw/refs/heads/main/zhitu.mcpb)
 
-在你常用的 AI 客户端里比较岗位、改简历、练面试。使用当前模型和已有额度，查岗无需注册，也不用再填 API Key。内置 780 份离线岗位样本，薪资来自样本，无法确认岗位仍在招聘。
+插件在本机检索 780 份离线岗位样本，支持查看详情、比较岗位和提取辅导材料。简历分析、模拟面试和四周计划由客户端当前模型结合工具结果完成。岗位和薪资是样本，无法确认仍在招聘。
 
-> 用职途引航找广州的 Java 岗位。我会 Java、Spring 和 MySQL，帮我比较前三个岗位，再围绕第一个岗位做模拟面试，每次问一题。
+> 用职途引航查广州的 Java 岗位。我会 Java、Spring 和 MySQL，帮我比较前三个岗位，再围绕第一个岗位做模拟面试，每次问一题。
 
-## 第一次使用
+## WorkBuddy
 
-1. 下载上方**完整版**并解压。若通过 GitHub 的 Code → Download ZIP 获取仓库，请再解压里面的 `zhitu-desktop.zip`。
-2. Windows 双击 `start-windows.cmd`。macOS 和 Linux 在解压目录执行 `node desktop.mjs`。桌面助手需要 [Node.js 20.19 或以上版本](https://nodejs.org/)，无需安装 npm 依赖。
-3. 选择客户端，按提示启用插件，重启客户端并新建对话，试试上面的提问。
+1. 下载并完整解压 WorkBuddy 插件，保留整个文件夹。需要 Node.js 20.19 或更高版本。
+2. 双击 start.html，复制本机配置。若客户端找不到 node，在解压目录运行 node config.mjs 获取完整路径。
+3. 在支持本地 stdio 的 WorkBuddy 中打开「连接器」，添加自定义 MCP 连接器，粘贴配置并启用 zhitu。若已有服务，只合并 zhitu 一项。新建对话试试上面的问题。
 
-**不装软件也能试。** 双击完整版里的 `start.html`，选「复制给模型」，可跨城市选择 2 到 4 个岗位，编辑问题、复制给任意聊天模型或导出 Markdown。此模式不自动调用外部工具。
+## 其他客户端
 
-## 按客户端安装
-
-| 客户端 | 操作 |
+| 客户端 | 使用方式 |
 | --- | --- |
-| WorkBuddy | 在「技能 → 添加技能 → 上传技能」选择 [zhitu-skill.zip](https://github.com/yv1377/zhitu-career/raw/refs/heads/main/zhitu-skill.zip)，无需解压。也可用桌面助手安装本机技能。 |
-| DSH Desktop / NEXT | 使用桌面助手安装技能，或者从托盘打开 DSH 终端安装下方原生插件，二选一即可。 |
-| Claude Desktop | 在支持扩展的版本打开 [zhitu.mcpb](https://github.com/yv1377/zhitu-career/raw/refs/heads/main/zhitu.mcpb)。 |
-| Codex | 在完整版目录运行 `.\install-codex.ps1` 或按安装页给出的命令安装。 |
-| Cherry Studio、Cursor、VS Code、OpenCode、Gemini CLI | 在完整版打开 `start.html`，选择客户端，复制对应配置并保留已有服务。 |
-| 其他本地 MCP 客户端 | 选择 stdio，执行 `node config.mjs` 获取当前机器的绝对路径。也可克隆本仓库，直接用 node 运行根目录的 `server.mjs`。 |
+| DSH Desktop / NEXT | 在 DSH 终端执行下方命令，重启客户端。也可将地址换成下载的 tgz 文件绝对路径。 |
+| Claude Desktop | 使用支持扩展的版本打开 zhitu.mcpb。 |
+| Codex | 在完整包解压目录运行 PowerShell 脚本 ./install-codex.ps1，重启客户端。 |
+| Cherry Studio、Cursor、VS Code、OpenCode、Gemini CLI | 解压完整包后打开 start.html，选择客户端并复制本地配置。 |
+| 其他支持本地 MCP 的客户端 | 在完整包目录执行 node config.mjs，使用 stdio 配置。 |
 
-### DSH 原生插件
+    dsh plugin add https://raw.githubusercontent.com/yv1377/zhitu-career/main/dsh-plugin-zhitu.tgz
 
-在 DSH 终端执行，再重启客户端。若网络限制 GitHub 下载，可使用 [本地安装包](https://github.com/yv1377/zhitu-career/raw/refs/heads/main/dsh-plugin-zhitu.tgz)，把地址替换成带引号的文件绝对路径。
+完整包内双击 start-windows.cmd 或运行 node desktop.mjs 可启动本机助手自检。助手只监听本机回环地址，15 分钟无操作退出。仅使用 start.html 也能查看配置。更新时重新下载并导入，卸载时从客户端移除插件或 zhitu 连接器。升级后可手动移除旧版同名工具，避免重复。
 
-```sh
-dsh plugin add https://raw.githubusercontent.com/yv1377/zhitu-career/main/dsh-plugin-zhitu.tgz
-```
+## 隐私和使用范围
 
-### 更新和隐私
+- 四个工具只读随包附带的岗位库，无独立账号、联网授权、遥测或收藏记录。插件无需读取宿主的 API Key，也不会调用外部模型接口。不要把凭证写入配置。
+- 对话及工具结果由当前客户端和所选模型处理。若要求数据不离开设备，请使用离线模型并关闭客户端的联网和同步功能。使用脱敏的经历摘要，避免提交简历原件、姓名、电话或证件号码。
+- 本机配置可能包含系统用户名，只在本机粘贴。复制和导出由用户发起，剪贴板历史和导出的文件需自行管理。
+- [标准 MCP 插件](https://github.com/yv1377/zhitu-career/raw/refs/heads/main/zhitu-plugin.zip)
 
-- 各下载链接指向 main 的当前版本。下载后重新导入对应包。直接从克隆目录运行的用户可执行 `git pull --ff-only`，然后重启服务。
-- 桌面助手只监听本机地址，启动时自检，收到操作后才安装、更新或卸载本机技能。遇到用户改动会保留原文件。可点「退出助手」，15 分钟无操作也会退出。
-- 求职工具支持岗位检索、详情、技能对比和辅导。完整 MCP 另有可选的 ChatGPT 身份授权，仅管理本机收藏，不同步网站历史。插件不读取客户端密钥。请先脱敏再向客户端提交简历。
-- [版本清单](./latest.json) · [SHA-256 校验值](./SHA256SUMS.txt) · [标准插件包](https://github.com/yv1377/zhitu-career/raw/refs/heads/main/zhitu-plugin.zip) · [完整源码与测试](https://github.com/yv1377/zhitu-career/raw/refs/heads/main/zhitu-source.zip)
+[校验值](./SHA256SUMS.txt) · [版本清单](./latest.json) · [完整源码与测试](https://github.com/yv1377/zhitu-career/raw/refs/heads/main/zhitu-source.zip)
 
-开发者解压源码后进入 `source`，依次运行 `npm ci`、`npm run build` 和 `npm test`。
+解压源码后进入 source，依次执行 npm ci、npm run build 和 npm test。仓库根目录可直接用 node server.mjs 运行 MCP 服务。

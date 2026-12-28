@@ -1,40 +1,40 @@
 {
   "name": "zhitu-career",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "channel": "stable",
   "samples": 780,
   "files": {
     "zhitu-desktop.zip": {
-      "sha256": "b08abef3eba1d8cd0abc43410d4a87184bd1d70898d0b6842861b81118ca2e78",
-      "size": 2404350
+      "sha256": "5b3c7428570c91798361c612db799dc636b943b43fe4a8421e24fd9d697d3661",
+      "size": 2284558
     },
     "dsh-plugin-zhitu.tgz": {
-      "sha256": "126a27fc61fb1e16989be3871b8495506f8d5905ff0d235746992f00c8fa6b65",
-      "size": 261988
+      "sha256": "c32a1c0d22af94967801ae9c0a68529e73d72490bc4a8af13eeeafb009bbf52e",
+      "size": 262360
     },
-    "zhitu-skill.zip": {
-      "sha256": "ed3f6dbd0fb54b83c407ed9841c76d8dc0e3d33de8798e21d20cef843999862b",
-      "size": 266624
+    "zhitu-workbuddy.zip": {
+      "sha256": "52867f241d5cffa2506724a326e58b8411b0b3715887f1af8094964365625aef",
+      "size": 348455
     },
     "zhitu-plugin.zip": {
-      "sha256": "8b618c20c44456ddbfb492c8dfcfd005001b4e399bf176699dcc31182d768a62",
-      "size": 356878
+      "sha256": "e61d57512121411cc301ab77a5c496d9a2bd6933baf827375de49ca1a06e8055",
+      "size": 345926
     },
     "zhitu.mcpb": {
-      "sha256": "5a592c7d4d71b1f015737495dcb743f58faa21b5cb90835d0a9b043dd0594912",
-      "size": 355405
+      "sha256": "94f52561bd5127c34d3eb8c4fc47d544ff63014d5b8b2f2435e47d3905d0d03f",
+      "size": 345507
     },
     "zhitu-source.zip": {
-      "sha256": "c43cdc0831553eb60a1759e963ddebf9adaffe460c9735f355d6d3796698cf3d",
-      "size": 4858662
+      "sha256": "c5f60951b3e0ca088895f2960c8908361a99724eeaf1059c873a694780729f83",
+      "size": 4609415
     },
     "dsh.mjs": {
-      "sha256": "2289f0d76e0736a5c1936493e3c9cc56f9ef5ad774ba8cb4f878a1845c2dddac",
-      "size": 460252
+      "sha256": "51f675dc589f2c0a8908de37ba97ab209c14dd069fd204f5f652f0b7698f01b1",
+      "size": 460765
     },
     "server.mjs": {
-      "sha256": "2cadfbf9abfe6657419aa5abec8b45675282b367f0ed12fe0a684ec3ae3e6649",
-      "size": 767013
+      "sha256": "f882c1481f179d0a69bb465a574fb10541d4f411adeb4cfdbc156a20ad966ebe",
+      "size": 740697
     },
     "jobs.json": {
       "sha256": "bd18aaf463023a215900cf45a3f0138fe0542b70caf057a2a4cb16d82b5c7bf3",
@@ -45,12 +45,12 @@
       "size": 108954
     },
     "package.json": {
-      "sha256": "f95e31daa9d837003666b6cb2282eb61618c82f5ddc132aafb1426ea3f5e94cf",
+      "sha256": "4917681ff6bc20ca9e94438b94871d418559c183b84783fe905706145d02773e",
       "size": 505
     },
     "README.md": {
-      "sha256": "4b6e37b073d29ef6d4a1de68c9d99d65be8ccdb3c82edeb56d927e84d47faf87",
-      "size": 3938
+      "sha256": "dcf0ce1df8a56cd711348c32b679041501294604a73b9f9a878ab0279dce9f31",
+      "size": 3453
     }
   }
 }
